@@ -5,15 +5,21 @@ The user-facing HD and CARTOON graphics are game-derived visual content
 published by the upstream **Hercules Recompiled** project.  Our team did not
 create, upscale, redraw or license that artwork; our only work on the archive
 is deterministic repackaging into the H3P v1 container used by the PS5 port.
+**No prebuilt H3P archive is hosted in this GitHub repository or published in
+the upstream release.**  Download the official loose pack from the
+[upstream `hd-packs` release](https://github.com/obaidr1/hercules-recompiled/releases/tag/hd-packs),
+or build the H3P archive locally from those official files.
 
 ## Verified durable companion asset (outside Git objects)
 
-To make a complete local package without recreating the archive, the verified
-visual-only H3P asset is kept alongside this Git project:
+To make a complete local package without recreating the archive, a verified
+visual-only H3P asset can be kept alongside this Git project as a
+source-available local companion (not hosted in this repository):
 
 | | |
 |---|---|
 | Path | Sibling folder outside this repository: `../hercules-recompiled-ps5-assets/SCES-00891.h3p` (not tracked by Git, not part of this source snapshot) |
+| Availability | **Not hosted in this GitHub repository** and no public prebuilt-H3P download is published upstream; local companion only. Rebuild from the official upstream assets below. |
 | Size | `2,272,900,269` bytes |
 | SHA-256 | `cd16651a26b572e1f71140a8d902cf8475441e7123a0bedde8fc9998bfe6b81a` |
 | Checksum file | `../hercules-recompiled-ps5-assets/SCES-00891.h3p.sha256` |
@@ -35,9 +41,9 @@ back at the sibling path if moving the project, or pass its location with
   https://github.com/obaidr1/hercules-recompiled/releases/tag/hd-packs
   (tag `hd-packs`, release commit
   `f2cbbf5f0874fd03f93f36bd57aec66f04080a8e`, published 2026-10-14 by
-  `obaidr1`; marked pre-release; 36 assets)
+  `obaidr1`; marked pre-release; 36 assets, none of them a prebuilt H3P)
 - **Official checksum list:**
-  https://github.com/obaidr1/hercules-recompiled/releases/download/hd-packs/SHA256SUMS.txt
+  [`SHA256SUMS.txt`](https://github.com/obaidr1/hercules-recompiled/releases/download/hd-packs/SHA256SUMS.txt)
   (copy retained at `../hercules-recompiled-ps5-assets/upstream-release/SHA256SUMS.txt`)
 
 SCES-00891 release components consumed (and their official SHA-256 values,
@@ -45,9 +51,9 @@ matching the pack's own release marker JSONs and `SHA256SUMS.txt`):
 
 | Official asset | Size | SHA-256 | Marker in pack |
 |---|---|---|---|
-| `cartoon-SCES-00891.tar` | 585,338,880 B | `afb05bcd328fb7017bd06ab0e90ddd07aab31fd2186a8679f363e4c86068154f` | `cartoon-release.json` `sha256` |
-| `hd-SCES-00891-core.tar.xz` | 237,596,008 B | `f8eb93fcbd28cde03fd50e9756468519fa25c89ab4307cd981a0f6397b9bd9bc` | `hd-release.json` `core` |
-| `hd-SCES-00891-levels.tar` | 1,323,100,160 B | `400dfd7c070a11aa98c45e039a851534df6943b9c10b641af732585812903df5` | `hd-release.json` `levels` |
+| [`cartoon-SCES-00891.tar`](https://github.com/obaidr1/hercules-recompiled/releases/download/hd-packs/cartoon-SCES-00891.tar) | 585,338,880 B | `afb05bcd328fb7017bd06ab0e90ddd07aab31fd2186a8679f363e4c86068154f` | `cartoon-release.json` `sha256` |
+| [`hd-SCES-00891-core.tar.xz`](https://github.com/obaidr1/hercules-recompiled/releases/download/hd-packs/hd-SCES-00891-core.tar.xz) | 237,596,008 B | `f8eb93fcbd28cde03fd50e9756468519fa25c89ab4307cd981a0f6397b9bd9bc` | `hd-release.json` `core` |
+| [`hd-SCES-00891-levels.tar`](https://github.com/obaidr1/hercules-recompiled/releases/download/hd-packs/hd-SCES-00891-levels.tar) | 1,323,100,160 B | `400dfd7c070a11aa98c45e039a851534df6943b9c10b641af732585812903df5` | `hd-release.json` `levels` |
 
 The upstream release page states: *"HD replacement textures for the five PAL
 versions (SCES-00891 EN, -00892 FR, -00893 DE, -00894 IT, -00895 ES). The
@@ -81,11 +87,12 @@ From the upstream README (current `main`, accessed 2026-12-30; preserved at
   Recompiled** project (`obaidr1/hercules-recompiled`, `hd-packs` release) and
   do not invent an artist or licence.  We do not describe CARTOON as
   AI/upscaler output; "hand-finished redraw" is upstream's description.
-- **H3P container:** built locally with this repository's
-  `herc-src/decomp/tools/hd_pack_archive.py build` from the loose SCES-00891
-  HD+CARTOON files.  It preserves PNG bytes and relative paths exactly; the
-  container is not an upstream-published file.  The local scratch build inputs
-  are reproducible from the official assets above (their pins are recorded in
+- **H3P container:** a local repackaging built with this repository's
+  `herc-src/decomp/tools/hd_pack_archive.py build` from the official loose
+  SCES-00891 HD+CARTOON files linked above.  It preserves PNG bytes and
+  relative paths exactly; the container is not an upstream-published file and
+  is not hosted in this GitHub repository.  The local scratch build inputs are
+  reproducible from the official assets above (their pins are recorded in
   `release/local/companion-asset.json`).
 - **Upstream code licence:** upstream README: *"The framework in
   `port/psxrecomp` and the patches against it are under the PolyForm
@@ -116,9 +123,10 @@ python3 scripts/package_local.py \
 - **Original-only** (no HD/CARTOON): omit `--hd-archive`/`--hd-pack`.  The
   resulting state disables HD sprites and includes no texture pack.
 - **Identical HD/CARTOON content** requires the external pack: either the
-  companion H3P above (`--hd-archive`) or the upstream release's loose
-  HD+CARTOON files (`--hd-pack DIR|ZIP`, which rebuilds an H3P whose SHA-256
-  should equal `cd16651a…` if the loose files are identical).
+  companion H3P above when present locally (`--hd-archive`) or the
+  [upstream release](https://github.com/obaidr1/hercules-recompiled/releases/tag/hd-packs)'s
+  official loose HD+CARTOON files (`--hd-pack DIR|ZIP`, which rebuilds an H3P
+  whose SHA-256 should equal `cd16651a…` if the loose files are identical).
 - Another verified H3P archive can be passed to `--hd-archive`; the build
   manifest records whether it matches the pinned reference hash and whether
   CARTOON variants are present.

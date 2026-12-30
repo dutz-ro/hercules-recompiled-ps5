@@ -10,7 +10,7 @@ publication or console operations.
 | Input | Required | Notes |
 |---|---|---|
 | SCES-00891 disc backup (`--disc`) | yes | `.cue` + `.bin` (Redump), raw `.bin`, `.chd` (needs libchdr for CHD extraction), or `.zip`/`.7z`/`.rar` containing the dump (uses local `7z`/`7zz`/`7za`). `.iso` only with `--allow-iso-rebuild` (boot-EXE check only; converted image is not identity-pinned). Validated **before** heavy work: size `409,619,616`, MD5 `1722a7ac7480b4f7e76b309714d097f7`, SHA-1 `a20855b9ddf3cc651f8dc0ffd5fa2f62cef6d5ca`, CRC32 `f3ad0716`. |
-| HD/CARTOON content | optional | `--hd-archive PATH` uses a verified H3P directly (no rebuild). The verified companion is `../hercules-recompiled-ps5-assets/SCES-00891.h3p` (2,272,900,269 B, SHA-256 `cd1665…`). `--hd-pack DIR|ZIP` builds H3P from loose `replacements/` (+ `variants/hero-redraw/` for CARTOON). Neither given → **original-only** title (no HD/CARTOON). |
+| HD/CARTOON content | optional | `--hd-archive PATH` uses a verified local H3P directly (no rebuild); a verified copy exists only as a source-available local companion outside Git (`../hercules-recompiled-ps5-assets/SCES-00891.h3p`, 2,272,900,269 B, SHA-256 `cd1665…`), **not hosted in this repository**. `--hd-pack DIR|ZIP` builds H3P from the official loose `replacements/` (+ `variants/hero-redraw/` for CARTOON) from the [upstream `hd-packs` release](https://github.com/obaidr1/hercules-recompiled/releases/tag/hd-packs). Neither given → **original-only** title (no HD/CARTOON). |
 | PS5 executable | yes | `--eboot PATH` stages a prebuilt FSELF (magic `4f153d1d` verified). Without it, the script validates the external toolchain with `scripts/build_ps5.sh --check-only` and builds from current HEAD (Vulkan, ~77 s). Building needs the external SDK/toolchain from `BUILDING.md`; nothing is auto-fetched. |
 | PS5 runtime `libc.prx` | only for `--eboot` | `--libc-prx PATH`, `$PS5APP/runtime/libc.prx`, or `$HERC_EXTERNAL/ps5-homebrew-ui/runtime/libc.prx` (from the external ps5-homebrew-ui template; not in Git). A built eboot already carries it. |
 | FFPKG packer | yes | `--ffpkg-tool PATH`, `$PS5_DUMP_FORGE`, `ps5-dump-forge-cli` on `PATH`, or `external/ps5-dump-forge-cli`. External proprietary-adjacent tool (0.7.2 used for the reference image); never downloaded or committed. |
@@ -44,7 +44,9 @@ python3 scripts/package_local.py \
     --out-dir /path/to/output
 ```
 
-From official loose HD+CARTOON files (rebuilds the H3P, then stages/packs):
+From official loose HD+CARTOON files (download from the
+[upstream `hd-packs` release](https://github.com/obaidr1/hercules-recompiled/releases/tag/hd-packs);
+rebuilds the H3P, then stages/packs):
 
 ```sh
 python3 scripts/package_local.py --disc "/path/to/SCES-00891.cue" \

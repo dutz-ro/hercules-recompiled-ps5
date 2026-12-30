@@ -1,12 +1,12 @@
 # Publication snapshot — what is included, what was left out, and audit notes
 
-This repository is a **private, source-only snapshot** prepared for review. It is not a
-release and no binary, package or game data is published here. The private working
-repository it was exported from was left untouched.
+This repository is a **public, source-only snapshot** prepared for review and published
+on GitHub. It is not a release and no binary, package or game data is published here. The
+local working repository it was exported from was left untouched.
 
 ## Export provenance
 
-- Source: private local working repository at commit
+- Source: separate local working repository at commit
   `fbdbf89574995fbd1aa6d41cea2414ec7c178802` (tree
   `ee88ab80d0c28fd71f7b9405d5c93f8bf2b9fa3d`), branch `main`, 2,878 tracked files.
 - Export: the tracked tree was extracted with `git archive`, filtered as listed below, and
@@ -105,5 +105,20 @@ omitted generated game code) is not reachable from this repository.
   disc check normally. The full `generate` run was not executed here because no PAL
   SCES-00891 disc backup is present in this environment; its prerequisites are
   Python 3.11+, CMake, Ninja and `gcc`/`clang`, documented in `BUILDING.md`.
-- **After push:** the private GitHub repository was cloned fresh and re-checked for
-  visibility, `main` SHA, tracked tree SHA, file inventory and the same audit scans.
+- **Public asset and link audit (2026-12-30):** the official upstream
+  [`hd-packs` release](https://github.com/obaidr1/hercules-recompiled/releases/tag/hd-packs)
+  is publicly reachable (tag `hd-packs`, 36 assets, including
+  `hd-SCES-00891-core.tar.xz`, `hd-SCES-00891-levels.tar`,
+  `cartoon-SCES-00891.tar` and `SHA256SUMS.txt`; the official checksum list
+  matches the local copy). No prebuilt `SCES-00891.h3p` is published in the
+  upstream release or in this repository. The verified H3P container
+  (2,272,900,269 bytes, SHA-256
+  `cd16651a26b572e1f71140a8d902cf8475441e7123a0bedde8fc9998bfe6b81a`,
+  306,270 visual-only entries) remains a source-available local companion
+  outside Git; it and the local FFPKG package are not hosted or linked here.
+  README/BUILDING/NOTICE/ATTRIBUTION link to the public upstream artwork
+  release; no HD/CARTOON artwork, H3P binary or private-host URL was added to
+  the repository.
+- **Visibility:** the repository was made public and the public endpoint was
+  cloned fresh to re-check visibility, `main` SHA, tracked tree SHA, file
+  inventory and the same audit scans.

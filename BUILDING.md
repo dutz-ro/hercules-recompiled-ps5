@@ -1,6 +1,6 @@
 # Building and packing Hercules Recompiled PS5 v3.0.0
 
-This repository is a source-only publication snapshot of the accepted v3.0.0
+This repository is a public, source-only snapshot of the accepted v3.0.0
 (v3-rofix4) sources.  It contains everything needed to rebuild the title
 **except** external authorized toolchains, game-owned data, and the game's
 translated program code generated from the disc — none of which are committed
@@ -20,9 +20,9 @@ Independent stages:
    — manual steps for the individual stages.
 
 Full local-flow details, examples, content profiles and validation results:
-`docs/LOCAL_PACKAGING.md`.  HD/CARTOON artwork attribution and the verified
-companion H3P asset (`../hercules-recompiled-ps5-assets/SCES-00891.h3p`):
-`docs/ATTRIBUTION.md`.
+`docs/LOCAL_PACKAGING.md`.  HD/CARTOON artwork attribution, the official
+[upstream Hercules Recompiled `hd-packs` release](https://github.com/obaidr1/hercules-recompiled/releases/tag/hd-packs),
+and the H3P archive notes: `docs/ATTRIBUTION.md`.
 
 ---
 
@@ -46,12 +46,16 @@ python3 scripts/package_local.py --disc /path/to/SCES-00891.cue \
   size/MD5/SHA-1/CRC32 before heavy work; `.iso` needs explicit
   `--allow-iso-rebuild` and is not identity-pinned.
 - `--hd-archive PATH` uses a verified H3P directly (no recreation); the
-  verified visual-only companion is
-  `../hercules-recompiled-ps5-assets/SCES-00891.h3p` (2,272,900,269 bytes,
-  SHA-256 `cd16651a26b572e1f71140a8d902cf8475441e7123a0bedde8fc9998bfe6b81a`,
-  upstream hd-packs release repackaged; see `docs/ATTRIBUTION.md`).
-- `--hd-pack DIR|ZIP` builds H3P from official loose HD/CARTOON files (adds
-  `variants/hero-redraw` for the CARTOON view); either HD option is optional.
+  verified visual-only companion is a source-available local archive outside
+  Git at `../hercules-recompiled-ps5-assets/SCES-00891.h3p` (2,272,900,269
+  bytes, SHA-256 `cd16651a26b572e1f71140a8d902cf8475441e7123a0bedde8fc9998bfe6b81a`),
+  repackaged locally from the official
+  [upstream `hd-packs` release](https://github.com/obaidr1/hercules-recompiled/releases/tag/hd-packs).
+  No prebuilt H3P is hosted in this repository or published upstream; see
+  `docs/ATTRIBUTION.md`.
+- `--hd-pack DIR|ZIP` builds H3P from official loose HD/CARTOON files from the
+  [upstream `hd-packs` release](https://github.com/obaidr1/hercules-recompiled/releases/tag/hd-packs)
+  (adds `variants/hero-redraw` for the CARTOON view); either HD option is optional.
 - **No HD option = original-only title** (no H3P, HD disabled in
   `mods/state.toml`).  Identical HD/CARTOON content requires the external
   pack/archive; it is not in Git.
@@ -145,7 +149,7 @@ scripts/build_ps5.sh --jobs 8
 `build_ps5.py` keeps the exact source list, defines and flags of the final
 build (`PSX_SDL3=1`, `PSX_NATIVE_BUILD=1`, `PS5_NATIVE_GL_BLIT=1`,
 `PS5_NATIVE_NO_HOLDCOPY=1`, `PS5_HAVE_RADV=1`, `PSX_HAVE_VULKAN=1`, ...).
-The only changes from the build-host copy are: private scratch-path defaults
+The only changes from the build-host copy are: local scratch-path defaults
 were replaced with repository-relative or environment-variable paths,
 `--with-data` now requires `--data-src`/`HERC_DATA_SRC`, and the OpenGL
 platform library path follows `PS5_PAYLOAD_SDK` unless `PS5_PLATFORM_LIB` is
@@ -272,11 +276,20 @@ python3 herc-src/decomp/tools/hd_pack_archive.py verify /path/to/SCES-00891.h3p 
 
 The accepted/reference archive has 306,270 entries, 2,272,900,269 bytes,
 SHA-256 `cd16651a26b572e1f71140a8d902cf8475441e7123a0bedde8fc9998bfe6b81a`.
-The build is deterministic for identical input paths and bytes.  To skip
-recreation entirely, use the verified companion archive directly with
+The build is deterministic for identical input paths and bytes.  The H3P
+container is a local repackaging: **no prebuilt `SCES-00891.h3p` is hosted in
+this repository or published upstream.**  Download the official loose
+SCES-00891 files from the
+[upstream `hd-packs` release](https://github.com/obaidr1/hercules-recompiled/releases/tag/hd-packs)
+(`hd-SCES-00891-core.tar.xz`, `hd-SCES-00891-levels.tar`,
+`cartoon-SCES-00891.tar`; checksums in
+[`SHA256SUMS.txt`](https://github.com/obaidr1/hercules-recompiled/releases/download/hd-packs/SHA256SUMS.txt)).
+A verified copy can exist as a source-available local companion outside Git at
+`../hercules-recompiled-ps5-assets/SCES-00891.h3p`; when present, use it
+directly with
 `scripts/package_local.py --hd-archive ../hercules-recompiled-ps5-assets/SCES-00891.h3p`
-(see `docs/ATTRIBUTION.md` for the upstream hd-packs source and credits).
-Other CLI modes: `info`, `list [--prefix PREFIX]`, `read PACK PATH OUTPUT`.
+(see `docs/ATTRIBUTION.md` for credits).  Other CLI modes: `info`,
+`list [--prefix PREFIX]`, `read PACK PATH OUTPUT`.
 
 ### 3b. Assemble the title folder
 
@@ -380,7 +393,7 @@ packaging; none of those actions are automated here.
   in `ps5port/` and the old `build_ps5.py.bak` / `app_heap.orig.c` backups were
   not carried over; their effects are already in the final source.
 - `ps5port/build_ps5.py` and `ps5port/assemble_ffpkg.py` were parameterized as
-  described above so no private scratch path is a hidden requirement.
+  described above so no local scratch path is a hidden requirement.
 - Changes after the historical `v3.0.0` snapshot (local tag `v3.0.1-local`):
   `ps5port/herc_ps5_main.c` no longer forces `PSX_FPS_TELEMETRY=1` (visible FPS
   OSD defaults OFF; existing env/key opt-in preserved); added
@@ -388,9 +401,9 @@ packaging; none of those actions are automated here.
   verification and attribution/docs.  The historical accepted image and its
   hashes in `release/v3.0.0/` remain untouched; no byte identity with a HEAD
   rebuild is claimed.
-- Publication snapshot: exported from the private working repository's final
-  commit (`fbdbf89…`, "PS5: hide Window/Fullscreen settings row; keep PC
-  unchanged") as a fresh single-commit history with the local working repo
+- Publication snapshot: exported from a separate local working repository's
+  final commit (`fbdbf89…`, "PS5: hide Window/Fullscreen settings row; keep PC
+  unchanged") as a fresh single-commit history with that working repository
   left untouched.  Host-specific paths were replaced with relative or generic
   descriptions and the omissions listed in `NOTICE.md` and
   `docs/PUBLICATION_SNAPSHOT.md` were applied; code and hashes were not
@@ -411,8 +424,11 @@ packaging; none of those actions are automated here.
   program code translated from the disc) and the prebuilt Windows Python/TCC
   files under `herc-src/port/psxrecomp/overlay_toolchain/`; regenerate the
   former from your own backup as described in §2.  The verified H3P companion
-  lives outside Git objects at `../hercules-recompiled-ps5-assets/SCES-00891.h3p`
-  when present.  HD/CARTOON artwork is upstream release content, not
+  is a source-available local archive outside Git at
+  `../hercules-recompiled-ps5-assets/SCES-00891.h3p` when present; no prebuilt
+  H3P is hosted here or published upstream, so rebuild it from the official
+  [upstream `hd-packs` release](https://github.com/obaidr1/hercules-recompiled/releases/tag/hd-packs)
+  assets (see §3a).  HD/CARTOON artwork is upstream release content, not
   project-created (see `docs/ATTRIBUTION.md`).
 - Some upstream framework sources still reference generic third-party
   URLs/tools for non-PS5 platforms (Windows/Linux/Android release staging);

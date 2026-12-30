@@ -21,7 +21,7 @@ components.
 - **About 60 FPS** measured on **PS5 firmware 14.23** — this is a measurement, not a guarantee.
 - **Three visual modes: Original, HD and CARTOON.**
   - **Original** uses the graphics from your own disc.
-  - **HD** and **CARTOON** use the upstream visual texture pack (not included; see below).
+  - **HD** and **CARTOON** use the [upstream visual texture pack](https://github.com/obaidr1/hercules-recompiled/releases/tag/hd-packs) (not included; see below).
 - **Menu chords**: **Touchpad + Options** or **L3 + R3** opens the in-game menu.
   In the menu: **D-pad** moves, **Cross** selects, **Circle / Triangle / Options** goes back or closes.
 - **Level Select**: pick the level a new game starts in.
@@ -36,7 +36,8 @@ components.
   This is the only disc version supported and tested. **NTSC discs are untested** and are not claimed to work.
 - The external PS5 homebrew build toolchain described in [BUILDING.md](BUILDING.md).
   Nothing is downloaded automatically.
-- Optional: the upstream HD/CARTOON texture pack for the HD and CARTOON modes.
+- Optional: the [upstream HD/CARTOON texture pack](https://github.com/obaidr1/hercules-recompiled/releases/tag/hd-packs)
+  for the HD and CARTOON modes, or a local H3P archive rebuilt from it.
 
 **No game data is included in this repository.** There is no disc image, no music or audio,
 no translated game program code, no HD/CARTOON artwork, no `eboot.bin`, no FFPKG and no H3P
@@ -44,7 +45,7 @@ archive. You build everything from your own legally obtained backup.
 
 ## Source-only snapshot
 
-This repository is a **source-only** snapshot for review. These items are left out on purpose:
+This repository is a **public, source-only** snapshot. These items are left out on purpose:
 
 - `herc-src/port/versions/SCES-00891/generated/` — the game's program code translated from the disc.
   It stays out of Git, just as it does upstream. Regenerate it from your own backup (see
@@ -55,6 +56,24 @@ This repository is a **source-only** snapshot for review. These items are left o
 - HD/CARTOON artwork, H3P archives, disc backups, built executables, packages, logs and saves (never tracked).
 
 More detail: [docs/PUBLICATION_SNAPSHOT.md](docs/PUBLICATION_SNAPSHOT.md).
+
+## HD/CARTOON artwork and H3P archive
+
+HD/CARTOON artwork is **not committed here**. Download the official loose SCES-00891 files from the
+[upstream Hercules Recompiled `hd-packs` release](https://github.com/obaidr1/hercules-recompiled/releases/tag/hd-packs):
+[`hd-SCES-00891-core.tar.xz`](https://github.com/obaidr1/hercules-recompiled/releases/download/hd-packs/hd-SCES-00891-core.tar.xz),
+[`hd-SCES-00891-levels.tar`](https://github.com/obaidr1/hercules-recompiled/releases/download/hd-packs/hd-SCES-00891-levels.tar)
+and [`cartoon-SCES-00891.tar`](https://github.com/obaidr1/hercules-recompiled/releases/download/hd-packs/cartoon-SCES-00891.tar),
+with checksums in [`SHA256SUMS.txt`](https://github.com/obaidr1/hercules-recompiled/releases/download/hd-packs/SHA256SUMS.txt).
+Pass the unpacked folder/zip to `--hd-pack`, or build `SCES-00891.h3p` locally with
+`herc-src/decomp/tools/hd_pack_archive.py build`. Full attribution: [docs/ATTRIBUTION.md](docs/ATTRIBUTION.md).
+
+An **H3P archive** is this project's local container repackaging of those upstream visual files (306,270
+visual-only entries; pinned SHA-256 `cd16651a26b572e1f71140a8d902cf8475441e7123a0bedde8fc9998bfe6b81a`).
+No prebuilt H3P archive is published in this GitHub repository or in the upstream release. A verified copy
+exists only as a source-available local companion outside Git (`../hercules-recompiled-ps5-assets/SCES-00891.h3p`);
+it is not hosted or downloadable here. Without that local archive, build from the official upstream pack or
+use original-only graphics.
 
 ## Credits
 
@@ -72,7 +91,7 @@ More detail: [docs/PUBLICATION_SNAPSHOT.md](docs/PUBLICATION_SNAPSHOT.md).
   ps5-payload-sdk platform/FS shims (external inputs, not stored in this repository).
   The exact, unmodified GPL-3.0 license text is in [`LICENSE`](LICENSE)
   (also as [`licenses/Longshot-Oberon-GPL-3.0.txt`](licenses/Longshot-Oberon-GPL-3.0.txt)).
-- **HD and CARTOON artwork** — from the upstream Hercules Recompiled `hd-packs` release
+- **HD and CARTOON artwork** — from the [upstream Hercules Recompiled `hd-packs` release](https://github.com/obaidr1/hercules-recompiled/releases/tag/hd-packs)
   (tag `hd-packs`, commit `f2cbbf5f0874fd03f93f36bd57aec66f04080a8e`, 2026-10-14). Upstream names
   IllustrationJaNai (CC BY-NC-SA 4.0) and HDcube as the HD upscaling models; model files are not included.
   CARTOON is upstream's "hand-finished redraw"; upstream names no separate artist or license, so none is
