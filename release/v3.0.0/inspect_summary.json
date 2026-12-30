@@ -1,0 +1,26 @@
+{
+  "files": 33,
+  "total_bytes": 2762231730,
+  "file_bytes": 2838822912,
+  "empty_dirs": [
+    "assets/fonts",
+    "assets/img",
+    "cache",
+    "saves"
+  ],
+  "findings": [],
+  "cover_png_sha256": "6fadf54ca19d306b7b85005e217b6f5e54ab428697455560b91de7885e3fb0ee",
+  "file_list_matches_staging": true,
+  "title_id": "PPSA99222",
+  "title_name": "Hercules Recompiled",
+  "key_file_sizes": {
+    "eboot.bin": 60865597,
+    "game.toml": 4524,
+    "mods/state.toml": 1897,
+    "mods/texture-packs/SCES-00891/SCES-00891.h3p": 2272900269,
+    "sce_sys/icon0.png": 400481,
+    "settings.toml": 422
+  },
+  "files_path_size_digest": "18839b9e2c09f2850dec55ff04d1aeef019ca70d874877ce18bb12def64db087",
+  "staging_path_size_digest": "18839b9e2c09f2850dec55ff04d1aeef019ca70d874877ce18bb12def64db087"
+}

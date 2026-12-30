@@ -1,0 +1,14 @@
+# Preserve bytes for binary assets and vendored toolchain files.
+*.png binary
+*.ico binary
+*.dds binary
+*.exe binary
+*.dll binary
+*.pyd binary
+*.a binary
+*.o binary
+*.so binary
+*.elf binary
+*.prx binary
+*.bin binary
+*.dll binary

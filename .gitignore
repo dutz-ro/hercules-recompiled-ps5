@@ -1,0 +1,22 @@
+# Build and test scratch (never commit)
+build/
+build-host/
+external/
+work-test/
+archive-pack/
+disc-input/
+__pycache__/
+*.pyc
+.cache/
+
+# Game program code recompiled from the user's own disc stays outside Git
+herc-src/port/versions/*/generated/
+
+# Authorized/proprietary artifacts must stay outside Git
+*.ffpkg
+*.ffpkg.*
+*.h3p
+*.prx
+*.log
+*.ppm
+*.spv

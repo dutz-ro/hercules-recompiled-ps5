@@ -1,0 +1,117 @@
+format_version = 2
+
+[[package]]
+id = "hercules.draw-distance"
+
+[[package]]
+id = "hercules.events"
+
+[[package]]
+id = "hercules.frame-blend"
+
+[[package]]
+id = "hercules.hd-sprites"
+
+[[package]]
+id = "hercules.level-select"
+
+[[package]]
+id = "hercules.ntsc-speed"
+
+[[package]]
+id = "hercules.skip-intro"
+
+[[package]]
+id = "hercules.widescreen"
+
+[[package]]
+id = "psx.enhancement.cd-speed"
+
+[[package]]
+id = "psx.enhancement.hd-textures"
+
+[[feature]]
+package_id = "hercules.draw-distance"
+id = "draw-distance"
+enabled = false
+[feature.values]
+factor = "2"
+
+[[feature]]
+package_id = "hercules.events"
+id = "event-log"
+enabled = false
+
+[[feature]]
+package_id = "hercules.frame-blend"
+id = "frame-blend"
+enabled = false
+[feature.values]
+blend = "linear"
+
+[[feature]]
+package_id = "hercules.hd-sprites"
+id = "hd-sprites"
+enabled = true
+[feature.resources]
+pack = "/app0/mods/texture-packs/SCES-00891.view-sprites+levels+hud-redraw"
+
+[[feature]]
+package_id = "hercules.level-select"
+id = "level-select"
+enabled = false
+[feature.values]
+level = "off"
+
+[[feature]]
+package_id = "hercules.ntsc-speed"
+id = "ntsc-speed"
+enabled = true
+
+[[feature]]
+package_id = "hercules.skip-intro"
+id = "direct-start"
+enabled = false
+[feature.values]
+level = "1"
+
+[[feature]]
+package_id = "hercules.skip-intro"
+id = "launcher-return"
+enabled = false
+
+[[feature]]
+package_id = "hercules.skip-intro"
+id = "skip-fmv"
+enabled = false
+
+[[feature]]
+package_id = "hercules.skip-intro"
+id = "skip-intro"
+enabled = true
+
+[[feature]]
+package_id = "hercules.skip-intro"
+id = "skip-memcard"
+enabled = true
+
+[[feature]]
+package_id = "hercules.widescreen"
+id = "widescreen"
+enabled = true
+[feature.values]
+aspect = "16:9"
+
+[[feature]]
+package_id = "psx.enhancement.cd-speed"
+id = "cd-speed"
+enabled = false
+[feature.values]
+multiplier = "4"
+
+[[feature]]
+package_id = "psx.enhancement.hd-textures"
+id = "hd-textures"
+enabled = false
+[feature.resources]
+pack = "/download0/mods/texture-packs/SCES-00891"

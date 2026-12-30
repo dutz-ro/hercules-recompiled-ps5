@@ -1,0 +1,42 @@
+{
+  "schema": "hercules-recompiled-ps5-companion-asset-v1",
+  "file": "../hercules-recompiled-ps5-assets/SCES-00891.h3p",
+  "size": 2272900269,
+  "sha256": "cd16651a26b572e1f71140a8d902cf8475441e7123a0bedde8fc9998bfe6b81a",
+  "h3p_entries": 306270,
+  "h3p_payload_bytes": 2231100589,
+  "entry_types": {
+    "png": 306266,
+    "json": 3,
+    "yaml": 1
+  },
+  "visual_only": true,
+  "contains_audio_disc_executables_saves": false,
+  "redraw_variants_entries": 51121,
+  "upstream_project": "https://github.com/obaidr1/hercules-recompiled",
+  "upstream_hd_packs_release": "https://github.com/obaidr1/hercules-recompiled/releases/tag/hd-packs",
+  "upstream_release_tag": "hd-packs",
+  "upstream_release_commit": "f2cbbf5f0874fd03f93f36bd57aec66f04080a8e",
+  "upstream_release_published": "2026-10-14T23:42:02Z",
+  "upstream_assets_consumed": {
+    "cartoon-SCES-00891.tar": {
+      "size": 585338880,
+      "sha256": "afb05bcd328fb7017bd06ab0e90ddd07aab31fd2186a8679f363e4c86068154f"
+    },
+    "hd-SCES-00891-core.tar.xz": {
+      "size": 237596008,
+      "sha256": "f8eb93fcbd28cde03fd50e9756468519fa25c89ab4307cd981a0f6397b9bd9bc"
+    },
+    "hd-SCES-00891-levels.tar": {
+      "size": 1323100160,
+      "sha256": "400dfd7c070a11aa98c45e039a851534df6943b9c10b641af732585812903df5"
+    }
+  },
+  "upstream_checksums_url": "https://github.com/obaidr1/hercules-recompiled/releases/download/hd-packs/SHA256SUMS.txt",
+  "release_marker_json_match_official_sums": true,
+  "repackaging_only": "H3P v1 container built locally from upstream loose HD+CARTOON files; our team did not author/upscale/redraw the artwork.",
+  "credits": {
+    "hd_pack": "Hercules Recompiled upstream project (obaidr1/hercules-recompiled), hd-packs release; upstream README names upscaling models IllustrationJaNai (CC BY-NC-SA 4.0) and HDcube; model files not included",
+    "cartoon": "Hercules Recompiled upstream project, hd-packs asset cartoon-SCES-00891.tar; upstream README: 'a hand-finished redraw of Hercules, the muses and more (over 1,000 frames)'; no separate artist or licence stated upstream"
+  }
+}

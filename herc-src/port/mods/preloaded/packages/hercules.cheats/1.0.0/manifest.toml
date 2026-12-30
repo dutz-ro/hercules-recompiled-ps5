@@ -1,0 +1,22 @@
+format_version = 5
+id = "hercules.cheats"
+version = "1.0.0"
+name = "Gameplay cheats"
+author = "hercules decomp"
+description = "Backend for the in-game single-player cheats: Helmet of Invincibility, Infinite Energy, Infinite Lives, Have All Letters and 100% Coins. Cheats stay off until selected in the in-game menu."
+resolver = "declarative"
+save_compatibility = "shared"
+
+[[target]]
+game_id = "SCES-00891"
+
+[[feature]]
+id = "cheats"
+name = "Gameplay cheats backend"
+description = "Lets the in-game menu enable the single-player cheats. Every cheat is opt-in and off by default."
+group = "Gameplay"
+default_enabled = true
+
+[[plugin]]
+feature = "cheats"
+id = "hercules.cheats"

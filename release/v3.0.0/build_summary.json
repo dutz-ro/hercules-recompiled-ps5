@@ -1,0 +1,60 @@
+{
+  "image": "PPSA99222-hercules-recompiled-v3rofix4-20261230-1100Z-c0babac7.ffpkg",
+  "image_sha256": "09b39056e70f7e09635b41a690674143e399b2eadc1be86b70c670152a3a9728",
+  "image_size": 2838822912,
+  "name_length": 62,
+  "forge_seconds": 14.6,
+  "stage": {
+    "ok": true,
+    "release_dir": "herc_release_buildhost_v3-rofix4_20261230-1100Z",
+    "name": "PPSA99222-hercules-recompiled-v3rofix4-20261230-1100Z-c0babac7.ffpkg",
+    "files": 33,
+    "logical_bytes": 2762231730,
+    "changed_vs_v3_staging": [
+      "eboot.bin"
+    ],
+    "missing": [],
+    "extra": [],
+    "eboot_sha256": "c0babac732dcea9eb309687ec246aa5cc03645e3af24af714e76cd86d00d0f4d",
+    "eboot_size": 60865597,
+    "eboot_magic": "4f153d1d000101120101000060051005",
+    "h3p_sha256": "cd16651a26b572e1f71140a8d902cf8475441e7123a0bedde8fc9998bfe6b81a",
+    "h3p_size": 2272900269,
+    "profile_checks": {
+      "mods/texture-packs/SCES-00891/SCES-00891.h3p": true,
+      "sce_sys/icon0.png": true,
+      "settings.toml": true,
+      "mods/state.toml": true,
+      "mods/texture-packs/SCES-00891.view-sprites+levels+hud-redraw/layers.txt": true,
+      "game.toml": true
+    },
+    "baseline_manifest_sha256": "8b877c28ba09cd28ae02887ad29cfca0c0b4c26219a2f46602258f861a72cd29",
+    "candidate_staging_manifest_sha256": "6ab8b6947859a031bc5309370be964d8cc0627637ceb8b7871f3c9a064261a43"
+  },
+  "inspect": {
+    "files": 33,
+    "total_bytes": 2762231730,
+    "file_bytes": 2838822912,
+    "empty_dirs": [
+      "assets/fonts",
+      "assets/img",
+      "cache",
+      "saves"
+    ],
+    "findings": [],
+    "cover_png_sha256": "6fadf54ca19d306b7b85005e217b6f5e54ab428697455560b91de7885e3fb0ee",
+    "file_list_matches_staging": true,
+    "title_id": "PPSA99222",
+    "title_name": "Hercules Recompiled",
+    "key_file_sizes": {
+      "eboot.bin": 60865597,
+      "game.toml": 4524,
+      "mods/state.toml": 1897,
+      "mods/texture-packs/SCES-00891/SCES-00891.h3p": 2272900269,
+      "sce_sys/icon0.png": 400481,
+      "settings.toml": 422
+    },
+    "files_path_size_digest": "18839b9e2c09f2850dec55ff04d1aeef019ca70d874877ce18bb12def64db087",
+    "staging_path_size_digest": "18839b9e2c09f2850dec55ff04d1aeef019ca70d874877ce18bb12def64db087"
+  }
+}

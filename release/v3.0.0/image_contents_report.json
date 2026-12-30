@@ -1,0 +1,386 @@
+{
+  "ok": true,
+  "image": "PPSA99222-hercules-recompiled-v3rofix4-20261230-1100Z-c0babac7.ffpkg",
+  "image_sha256": "09b39056e70f7e09635b41a690674143e399b2eadc1be86b70c670152a3a9728",
+  "image_size": 2838822912,
+  "method": "mini UFS2 reader on the finished rofix4 .ffpkg (64 KiB blocks, 256 B inodes, 4 cgs); every file hashed in-stream from the image; no mount/extract and no console access",
+  "all_files_hashed": 33,
+  "all_files_match_staging": true,
+  "bad": [],
+  "all_files": {
+    "assets/psxrecomp.png": {
+      "sha256": "c2f3886727558480cc2c397119f6b411ac70c0e4969627561551f11c3c144485",
+      "size": 15093,
+      "first16": "89504e470d0a1a0a0000000d49484452",
+      "matches_staging": true
+    },
+    "bios/OpenBIOS.LICENSE": {
+      "sha256": "98996af8dd3199a8519785b6d36f037ed607ba14d3181f6de2bdd79374f77380",
+      "size": 1575,
+      "first16": "4c6963656e7365206e6f746963652066",
+      "matches_staging": true
+    },
+    "bios/openbios.bin": {
+      "sha256": "fabe498fbf224e4721f12f31b6f5fe0659205e341dc4e5c5f91b9bd1a1011c57",
+      "size": 524288,
+      "first16": "1300083c3f240835801f013c101028ac",
+      "matches_staging": true
+    },
+    "disc/Disney's Action Game featuring Hercules (Europe).bin": {
+      "sha256": "d4dbe49b7e7cf21713cf69839cd137eaff84f2156c061cc644ea7f4633ca9487",
+      "size": 409619616,
+      "first16": "00ffffffffffffffffffff0000020002",
+      "matches_staging": true
+    },
+    "disc/Disney's Action Game featuring Hercules (Europe).cue": {
+      "sha256": "233db2f374d1efb60a332ace7161d8703e09a3d6598c92e969fc6df0998f1934",
+      "size": 111,
+      "first16": "46494c4520224469736e657927732041",
+      "matches_staging": true
+    },
+    "eboot.bin": {
+      "sha256": "c0babac732dcea9eb309687ec246aa5cc03645e3af24af714e76cd86d00d0f4d",
+      "size": 60865597,
+      "first16": "4f153d1d000101120101000060051005",
+      "matches_staging": true
+    },
+    "game.toml": {
+      "sha256": "2b5205c15e1787b5c11802dd2342f31ed4e9fc569dc041347d32a2f0a68fe965",
+      "size": 4524,
+      "first16": "23204175746f66696c6c656420627920",
+      "matches_staging": true
+    },
+    "game_options.toml": {
+      "sha256": "d2c0e1fffb2eef571ece075a6619aa9ce547a7aa0de8f87328a5f54642330b88",
+      "size": 373,
+      "first16": "23204e617469766520696e2d67616d65",
+      "matches_staging": true
+    },
+    "mods/README.md": {
+      "sha256": "144cbaca7a4a62b5df394598e98e4698e0332f923289ece5d2428b5419dac283",
+      "size": 571,
+      "first16": "23205072656c6f61646564206d6f6473",
+      "matches_staging": true
+    },
+    "mods/bundled/hercules.cheats/1.0.0/manifest.toml": {
+      "sha256": "a0b9560ec3dad29295f7ea91dda4c2ec994acf1401e7535d8ce50ba9b754b745",
+      "size": 676,
+      "first16": "666f726d61745f76657273696f6e203d",
+      "matches_staging": true
+    },
+    "mods/bundled/hercules.draw-distance/1.0.0/manifest.toml": {
+      "sha256": "6734bf0ae7e1b7073bd31add8acee24d8dc66bd3deab1ea109c183f2043e2c8c",
+      "size": 1056,
+      "first16": "666f726d61745f76657273696f6e203d",
+      "matches_staging": true
+    },
+    "mods/bundled/hercules.events/1.0.0/manifest.toml": {
+      "sha256": "d3683bd8383efaa3bd91efdbdb41fcb1064b110a35c025192d5a0dea2f1511ce",
+      "size": 802,
+      "first16": "666f726d61745f76657273696f6e203d",
+      "matches_staging": true
+    },
+    "mods/bundled/hercules.frame-blend/1.0.0/manifest.toml": {
+      "sha256": "399a5ecc4f5865252655a2d0a6cec388da09ebe56dc4becc5ef34988096ba7ad",
+      "size": 1149,
+      "first16": "666f726d61745f76657273696f6e203d",
+      "matches_staging": true
+    },
+    "mods/bundled/hercules.hd-sprites/1.0.0/manifest.toml": {
+      "sha256": "ab6f27f745646451b63827881afaf1ee25c60c88d62142902da970a38544be62",
+      "size": 1764,
+      "first16": "666f726d61745f76657273696f6e203d",
+      "matches_staging": true
+    },
+    "mods/bundled/hercules.level-select/1.0.0/manifest.toml": {
+      "sha256": "d8e9a4e0feff7042d2e2993305be1d076bbf79f96e526ade43327c0ba858f326",
+      "size": 1560,
+      "first16": "666f726d61745f76657273696f6e203d",
+      "matches_staging": true
+    },
+    "mods/bundled/hercules.ntsc-speed/1.0.0/manifest.toml": {
+      "sha256": "ef6baf0fbcd22be4d0c1e2ca00f01c1ff839515ea773360b4155000e73a707de",
+      "size": 779,
+      "first16": "666f726d61745f76657273696f6e203d",
+      "matches_staging": true
+    },
+    "mods/bundled/hercules.skip-intro/1.0.0/manifest.toml": {
+      "sha256": "2d832103bf86337d12d22c14e255ce1b2a163c9bfe3600c20b48894c9a0f8e24",
+      "size": 2659,
+      "first16": "666f726d61745f76657273696f6e203d",
+      "matches_staging": true
+    },
+    "mods/bundled/hercules.widescreen/1.0.0/manifest.toml": {
+      "sha256": "2f4ad9cbca8a814905210ffdfc51a97d96a3a4142bddf53a5eeabc743f0037ed",
+      "size": 1293,
+      "first16": "666f726d61745f76657273696f6e203d",
+      "matches_staging": true
+    },
+    "mods/bundled/psx.enhancement.8mb-ram/1.0.0/manifest.toml": {
+      "sha256": "0b65578a2a7b454c21a87236664cc94a6101c292a7ef99032c55873e68ca872f",
+      "size": 892,
+      "first16": "666f726d61745f76657273696f6e203d",
+      "matches_staging": true
+    },
+    "mods/bundled/psx.enhancement.cd-speed/1.0.0/manifest.toml": {
+      "sha256": "bec633b40d3776ccb3d9a7f18ded8346f5e1324a2d022a67737f89c98fb4e0a6",
+      "size": 1993,
+      "first16": "666f726d61745f76657273696f6e203d",
+      "matches_staging": true
+    },
+    "mods/bundled/psx.enhancement.fast-loading/1.0.0/manifest.toml": {
+      "sha256": "9a240fa737b616992deaf805f32b013246c5981a3406c6f843b034f54b18ae8e",
+      "size": 1611,
+      "first16": "666f726d61745f76657273696f6e203d",
+      "matches_staging": true
+    },
+    "mods/bundled/psx.enhancement.hd-textures/1.0.0/manifest.toml": {
+      "sha256": "2da6b868b952a674add1852047f76e7143db0fdef62a909f3056abd85d6fd1ea",
+      "size": 1670,
+      "first16": "666f726d61745f76657273696f6e203d",
+      "matches_staging": true
+    },
+    "mods/bundled/psx.enhancement.pgxp/1.0.0/manifest.toml": {
+      "sha256": "8da55f337264c25f61ed52215121a495fea0656afe71443da36e93aa73f6dbd9",
+      "size": 2268,
+      "first16": "666f726d61745f76657273696f6e203d",
+      "matches_staging": true
+    },
+    "mods/bundled/psx.presentation.bezel/1.0.0/manifest.toml": {
+      "sha256": "6b22f71aa57f9ce80bf90d9fdb9eab3cb7b61d266d450b93d3d70d4db943c696",
+      "size": 1015,
+      "first16": "666f726d61745f76657273696f6e203d",
+      "matches_staging": true
+    },
+    "mods/state.toml": {
+      "sha256": "6681f2d388db94fbb50492549fa19151f5ef5c9be2b95b34c3527cd56ae859e9",
+      "size": 1897,
+      "first16": "666f726d61745f76657273696f6e203d",
+      "matches_staging": true
+    },
+    "mods/texture-packs/SCES-00891.view-sprites+levels+hud-redraw/layers.txt": {
+      "sha256": "f93c9e685740242b9445b3d354600ead32ce0bce9cf7f55e367cfc2047e09733",
+      "size": 850,
+      "first16": "23207772697474656e20627920746865",
+      "matches_staging": true
+    },
+    "mods/texture-packs/SCES-00891/SCES-00891.h3p": {
+      "sha256": "cd16651a26b572e1f71140a8d902cf8475441e7123a0bedde8fc9998bfe6b81a",
+      "size": 2272900269,
+      "first16": "4845524333504b000100000080000000",
+      "matches_staging": true
+    },
+    "sce_module/libc.prx": {
+      "sha256": "e6ff45d16adf687855cc3b33b0c8a4132b6504360b221e0a34c7e99fb3ba0036",
+      "size": 1284674,
+      "first16": "5414f5ee000101120101000060051006",
+      "matches_staging": true
+    },
+    "sce_sys/icon0.png": {
+      "sha256": "6fadf54ca19d306b7b85005e217b6f5e54ab428697455560b91de7885e3fb0ee",
+      "size": 400481,
+      "first16": "89504e470d0a1a0a0000000d49484452",
+      "matches_staging": true
+    },
+    "sce_sys/param.json": {
+      "sha256": "3f912f25d0141d01cd8a1099363557a7c8d1061522602a97342d80686b99a3a8",
+      "size": 1106,
+      "first16": "7b0a2020226167654c6576656c223a20",
+      "matches_staging": true
+    },
+    "sce_sys/pic0.dds": {
+      "sha256": "7c6f4e83c420348ae560a60ec89aed608d11242a7428fa782ef743a5bc8106ad",
+      "size": 8294548,
+      "first16": "444453207c00000007100a0070080000",
+      "matches_staging": true
+    },
+    "sce_sys/pic1.dds": {
+      "sha256": "3c3ad6e69c1689a61aeff3833dedd7395bed229710a06d0220e1c5b892535850",
+      "size": 8294548,
+      "first16": "444453207c00000007100a0070080000",
+      "matches_staging": true
+    },
+    "settings.toml": {
+      "sha256": "47a97bbc5cf70f5a8cf06d1a39ff394ffff122fd14a8fe8e1666fcc2202ba7d2",
+      "size": 422,
+      "first16": "5b766964656f5d0a696e7465726e616c",
+      "matches_staging": true
+    }
+  },
+  "key_checks": {
+    "eboot_hash": true,
+    "eboot_size": true,
+    "eboot_fself_magic": true,
+    "icon": true,
+    "settings": true,
+    "state": true,
+    "layers": true,
+    "h3p": true,
+    "h3p_magic": true,
+    "cheats_manifest": true,
+    "level_select_manifest": true,
+    "game_toml": true
+  },
+  "embedded_executable": {
+    "path": "eboot.bin",
+    "sha256": "c0babac732dcea9eb309687ec246aa5cc03645e3af24af714e76cd86d00d0f4d",
+    "size": 60865597,
+    "first16": "4f153d1d000101120101000060051005",
+    "magic_u32": "0x101",
+    "fself": true,
+    "matches_rofix4_target": true,
+    "menu_replay_markers": 0,
+    "rofix4_marker_counts": {
+      "PSX_DATA_DIR": 1,
+      "/download0": 1,
+      "/app0": 13,
+      "%s/herc_telemetry.log": 1,
+      "%s/psxrecomp.log": 1,
+      "herc_final_frame.ppm": 1,
+      "herc_final_frame_shot": 1,
+      "capture_final": 1,
+      "capture_request": 1,
+      "renderer_config": 1,
+      "renderer_active": 1,
+      "renderer_vulkan_ready": 1,
+      "present_first": 1,
+      "hd_vk": 1,
+      "hd_upload": 1,
+      "hd_authority": 2,
+      "hd_worker_ok": 1,
+      "hd_sync_skip": 1,
+      "hd_decode_fail": 1,
+      "hd_worker_fail": 1,
+      "hd_use": 1
+    },
+    "rofix4_markers_present": true
+  },
+  "data_paths": {
+    "disc_track": {
+      "path": "disc/Disney's Action Game featuring Hercules (Europe).bin",
+      "sha256": "d4dbe49b7e7cf21713cf69839cd137eaff84f2156c061cc644ea7f4633ca9487",
+      "size": 409619616,
+      "matches_v3_staging": true
+    },
+    "texture_pack": {
+      "path": "mods/texture-packs/SCES-00891/SCES-00891.h3p",
+      "sha256": "cd16651a26b572e1f71140a8d902cf8475441e7123a0bedde8fc9998bfe6b81a",
+      "size": 2272900269,
+      "magic": "4845524333504b000100000080000000",
+      "matches_v3_staging": true
+    },
+    "layer_view": {
+      "path": "mods/texture-packs/SCES-00891.view-sprites+levels+hud-redraw/layers.txt",
+      "sha256": "f93c9e685740242b9445b3d354600ead32ce0bce9cf7f55e367cfc2047e09733",
+      "size": 850
+    },
+    "runtime_markers_in_embedded_eboot": {
+      "PSX_DATA_DIR": 1,
+      "/download0": 1,
+      "/app0": 13,
+      "%s/herc_telemetry.log": 1,
+      "%s/psxrecomp.log": 1,
+      "herc_final_frame.ppm": 1,
+      "herc_final_frame_shot": 1
+    },
+    "runtime_outputs_absent_from_read_only_image": true,
+    "note": "Image-side app/data paths are verified directly from the finished FFPKG. The writable /download0 runtime mapping/capture itself cannot be runtime-confirmed without a launch, which is intentionally deferred."
+  },
+  "empty_dir_lists": {
+    "cache": [],
+    "saves": [],
+    "assets/fonts": [],
+    "assets/img": []
+  },
+  "image_dirs": [
+    "assets",
+    "assets/fonts",
+    "assets/img",
+    "bios",
+    "cache",
+    "disc",
+    "mods",
+    "mods/bundled",
+    "mods/bundled/hercules.cheats",
+    "mods/bundled/hercules.cheats/1.0.0",
+    "mods/bundled/hercules.draw-distance",
+    "mods/bundled/hercules.draw-distance/1.0.0",
+    "mods/bundled/hercules.events",
+    "mods/bundled/hercules.events/1.0.0",
+    "mods/bundled/hercules.frame-blend",
+    "mods/bundled/hercules.frame-blend/1.0.0",
+    "mods/bundled/hercules.hd-sprites",
+    "mods/bundled/hercules.hd-sprites/1.0.0",
+    "mods/bundled/hercules.level-select",
+    "mods/bundled/hercules.level-select/1.0.0",
+    "mods/bundled/hercules.ntsc-speed",
+    "mods/bundled/hercules.ntsc-speed/1.0.0",
+    "mods/bundled/hercules.skip-intro",
+    "mods/bundled/hercules.skip-intro/1.0.0",
+    "mods/bundled/hercules.widescreen",
+    "mods/bundled/hercules.widescreen/1.0.0",
+    "mods/bundled/psx.enhancement.8mb-ram",
+    "mods/bundled/psx.enhancement.8mb-ram/1.0.0",
+    "mods/bundled/psx.enhancement.cd-speed",
+    "mods/bundled/psx.enhancement.cd-speed/1.0.0",
+    "mods/bundled/psx.enhancement.fast-loading",
+    "mods/bundled/psx.enhancement.fast-loading/1.0.0",
+    "mods/bundled/psx.enhancement.hd-textures",
+    "mods/bundled/psx.enhancement.hd-textures/1.0.0",
+    "mods/bundled/psx.enhancement.pgxp",
+    "mods/bundled/psx.enhancement.pgxp/1.0.0",
+    "mods/bundled/psx.presentation.bezel",
+    "mods/bundled/psx.presentation.bezel/1.0.0",
+    "mods/texture-packs",
+    "mods/texture-packs/SCES-00891",
+    "mods/texture-packs/SCES-00891.view-sprites+levels+hud-redraw",
+    "saves",
+    "sce_module",
+    "sce_sys"
+  ],
+  "root_listing": [
+    "assets",
+    "bios",
+    "cache",
+    "disc",
+    "eboot.bin",
+    "game.toml",
+    "game_options.toml",
+    "mods",
+    "saves",
+    "sce_module",
+    "sce_sys",
+    "settings.toml"
+  ],
+  "pack_dir_children": [
+    "SCES-00891.h3p"
+  ],
+  "view_dir_children": [
+    "layers.txt"
+  ],
+  "icon_png": {
+    "bytes": 400481,
+    "width": 512,
+    "height": 512,
+    "bit_depth": 8,
+    "color_type": 6,
+    "interlace": 0
+  },
+  "inspect_summary": {
+    "files": 33,
+    "total_bytes": 2762231730,
+    "file_bytes": 2838822912,
+    "findings": [],
+    "empty_dirs": [
+      "assets/fonts",
+      "assets/img",
+      "cache",
+      "saves"
+    ],
+    "cover_png_sha256": "6fadf54ca19d306b7b85005e217b6f5e54ab428697455560b91de7885e3fb0ee",
+    "file_list_matches_staging": true,
+    "files_path_size_digest": "18839b9e2c09f2850dec55ff04d1aeef019ca70d874877ce18bb12def64db087",
+    "staging_path_size_digest": "18839b9e2c09f2850dec55ff04d1aeef019ca70d874877ce18bb12def64db087"
+  },
+  "seconds": 6.1
+}

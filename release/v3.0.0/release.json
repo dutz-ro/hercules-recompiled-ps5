@@ -1,0 +1,153 @@
+{
+  "schema": "hercules-recompiled-ps5-release-v1",
+  "project": "Hercules Recompiled PS5 native homebrew title",
+  "title_id": "PPSA99222",
+  "title_name": "Hercules Recompiled",
+  "version": "3.0.0",
+  "tag": "v3.0.0",
+  "variant": "v3-rofix4",
+  "accepted": true,
+  "acceptance_date": "2026-12-30",
+  "summary": "User-accepted final v3 rofix4: bounded synchronous texture-decode gate (metadata size check before read), background worker decode evidence, renderer/Vulkan present/HD telemetry, one-shot final composed frame capture under the writable data dir, and read-only mounted-image storage/startup support.",
+  "provenance": {
+    "final_eboot_sha256": "c0babac732dcea9eb309687ec246aa5cc03645e3af24af714e76cd86d00d0f4d",
+    "final_ffpkg_sha256": "09b39056e70f7e09635b41a690674143e399b2eadc1be86b70c670152a3a9728",
+    "eboot_build": "herc_build_vk_rofix4 (197/197 sources compiled, 0 failed; linked 143.3 MB)",
+    "ffpkg_release_dir": "herc_release_buildhost_v3-rofix4_20261230-1100Z",
+    "source_reconciled_from": [
+      "local working workspace (herc-src, ps5port, tests, release notes)",
+      "remote Linux build-host workspace (herc-src final snapshot, ps5port, tests, build logs)"
+    ]
+  },
+  "artifacts": {
+    "eboot_self": {
+      "filename": "eboot.bin",
+      "sha256": "c0babac732dcea9eb309687ec246aa5cc03645e3af24af714e76cd86d00d0f4d",
+      "size": 60865597,
+      "magic_hex": "4f153d1d000101120101000060051005",
+      "committed": false,
+      "note": "Proprietary PS5 executable container / protected artifact; kept outside Git. Verify with --eboot."
+    },
+    "eboot_elf": {
+      "filename": "eboot.elf",
+      "sha256": "40d0886984a63c46aaea72adcf2e34e619cf57bb1e817513df5cb4cbc0981767",
+      "size": 63304856,
+      "committed": false
+    },
+    "ffpkg": {
+      "filename": "PPSA99222-hercules-recompiled-v3rofix4-20261230-1100Z-c0babac7.ffpkg",
+      "sha256": "09b39056e70f7e09635b41a690674143e399b2eadc1be86b70c670152a3a9728",
+      "size": 2838822912,
+      "committed": false,
+      "note": "Final accepted FFPKG image, 33 files, all hashed in-stream and matching staging_manifest.tsv."
+    },
+    "h3p_texture_archive": {
+      "filename": "SCES-00891.h3p",
+      "sha256": "cd16651a26b572e1f71140a8d902cf8475441e7123a0bedde8fc9998bfe6b81a",
+      "size": 2272900269,
+      "entries": 306270,
+      "committed": false,
+      "note": "Derived HD/CARTOON texture pack archive; proprietary/authorized game-derived data, not in Git."
+    },
+    "authorized_disc": {
+      "cue": {
+        "sha256": "233db2f374d1efb60a332ace7161d8703e09a3d6598c92e969fc6df0998f1934",
+        "size": 111
+      },
+      "bin": {
+        "sha256": "d4dbe49b7e7cf21713cf69839cd137eaff84f2156c061cc644ea7f4633ca9487",
+        "size": 409619616
+      },
+      "committed": false,
+      "note": "User-supplied Redump PAL SCES-00891 dump; never committed or fetched."
+    }
+  },
+  "release_staging": {
+    "files": 33,
+    "logical_bytes": 2762231730,
+    "ffpkg_file_bytes": 2838822912,
+    "all_files_match_staging": true,
+    "changed_vs_v3_compact_staging": [
+      "eboot.bin"
+    ],
+    "staging_manifest": "staging_manifest.tsv",
+    "reports": [
+      "build_summary.json",
+      "candidate_stage_report.json",
+      "inspect_summary.json",
+      "image_contents_report.json"
+    ]
+  },
+  "title_config": {
+    "settings.toml": {
+      "path": "release/v3.0.0/title/settings.toml",
+      "sha256": "47a97bbc5cf70f5a8cf06d1a39ff394ffff122fd14a8fe8e1666fcc2202ba7d2",
+      "size": 422
+    },
+    "mods/state.toml": {
+      "path": "release/v3.0.0/title/mods/state.toml",
+      "sha256": "6681f2d388db94fbb50492549fa19151f5ef5c9be2b95b34c3527cd56ae859e9",
+      "size": 1897
+    },
+    "mods/texture-packs/SCES-00891.view-sprites+levels+hud-redraw/layers.txt": {
+      "path": "release/v3.0.0/title/mods/layers.txt",
+      "sha256": "f93c9e685740242b9445b3d354600ead32ce0bce9cf7f55e367cfc2047e09733",
+      "size": 850
+    },
+    "game.toml": {
+      "path": "release/v3.0.0/title/game.toml",
+      "sha256": "2b5205c15e1787b5c11802dd2342f31ed4e9fc569dc041347d32a2f0a68fe965",
+      "size": 4524
+    },
+    "game_options.toml": {
+      "path": "release/v3.0.0/title/game_options.toml",
+      "sha256": "d2c0e1fffb2eef571ece075a6619aa9ce547a7aa0de8f87328a5f54642330b88",
+      "size": 373
+    },
+    "sce_sys/param.json": {
+      "path": "release/v3.0.0/title/sce_sys/param.json",
+      "sha256": "3f912f25d0141d01cd8a1099363557a7c8d1061522602a97342d80686b99a3a8",
+      "size": 1106
+    },
+    "sce_sys/icon0.png": {
+      "path": "assets/sce_sys/icon0.png",
+      "sha256": "6fadf54ca19d306b7b85005e217b6f5e54ab428697455560b91de7885e3fb0ee",
+      "size": 400481
+    }
+  },
+  "source_snapshot": {
+    "herc_src": "herc-src/port and herc-src/decomp/tools from reconciled final snapshot",
+    "ps5port": "ps5port/ (private scratch path defaults replaced by env/repo-relative paths; behavior unchanged)",
+    "tests": "tests/ and menu-test/ host sources (no binaries/fixtures with game data)",
+    "generated_static_recompilation": {
+      "path": "herc-src/port/versions/SCES-00891/generated",
+      "files": 30,
+      "note": "Static recompiler C output for SCES-00891 (main executable + 17 overlay units) needed by the final PS5 build; passes no graphics/audio data. Regenerable from the authorized disc with the psxrecomp toolchain."
+    }
+  },
+  "third_party": {
+    "psxrecomp_framework_commit": "2a4824fcb897cb635438958f0c8cffb5a27df656",
+    "hercules_recompiled_version": "0.5.12",
+    "framework_pins_file": "herc-src/port/framework_pins.txt",
+    "licenses": [
+      "herc-src/port/psxrecomp/LICENSE",
+      "herc-src/port/psxrecomp/THIRD_PARTY_ATTRIBUTION.md",
+      "herc-src/port/psxrecomp/overlay_toolchain/tcc/COPYING",
+      "herc-src/port/psxrecomp/overlay_toolchain/python/LICENSE.txt"
+    ]
+  },
+  "not_committed": [
+    "proprietary PS5 SDK / payload SDK / RADV binary archive / OpenGL SDK / FFPKG packer",
+    "eboot.bin, eboot.elf, reference ELF, libc.prx, llvm-pie.elf",
+    "FFPKG image and H3P texture archive; loose HD/CARTOON PNG pack",
+    "PS1 disc image/cue (SCES-00891 bin/cue)",
+    "build logs containing machine-specific paths, personal saves, caches, __pycache__, .before-* scratch backups"
+  ],
+  "artifact_status": "historical_reference_only",
+  "historical_reference_note": "Hashes in this file identify the originally accepted rofix4 image built before the local packaging flow and the release FPS-OSD default change. Current repository HEAD no longer forces PSX_FPS_TELEMETRY=1 in ps5port/herc_ps5_main.c, so an eboot/FFPKG rebuilt from HEAD is expected to differ; the originally accepted installed/reference image is preserved untouched and is not claimed to be byte-identical to a rebuild from current HEAD.",
+  "current_head_changes_vs_historical_reference": [
+    "ps5port/herc_ps5_main.c: visible FPS OSD default OFF (no forced PSX_FPS_TELEMETRY=1; opt-in env/key preserved)",
+    "scripts/package_local.py + release/local/: local backup -> compact FFPKG orchestrator, original-only or external HD/CARTOON",
+    "companion visual H3P asset pinned separately outside Git objects (no audio/disc)"
+  ]
+}

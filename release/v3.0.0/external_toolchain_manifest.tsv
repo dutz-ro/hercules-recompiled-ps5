@@ -1,0 +1,20 @@
+# External toolchain inputs used by the accepted v3.0.0 (rofix4) build on the
+# Debian 13 build host. None of these are committed or auto-fetched.
+# component	path_as_used_on_build_host	sha256	note
+ps5-homebrew-ui (ps5title)	tooling/prospero-clang18	15dd5f73472f5a1cfed9e974f550bddf1cec5f2136ec5ffe062a764b1c45b48a	PS5APP compiler wrapper
+ps5-homebrew-ui (ps5title)	build/host/ps5-native-tool	d47d0c0d1abd5ac7864dcb5b9a374b3b459d16dde8030dcf0c74cd1c37c5eb0e	links ELF and signs SELF eboot.bin
+ps5-homebrew-ui (ps5title)	build/obj/app_crt.o	2e8c526367313663b9843c01894312932b17fec121f9ccdff8f3f4f87b64cc08	CRT object
+ps5-homebrew-ui (ps5title)	build/obj/app_cpp_runtime.o	636b8e1235ac9f5072f46faf81c041e8011181278288393367b5c461bdc9c5e1	C++ runtime object
+ps5-homebrew-ui (ps5title)	tooling/native/ps5-pie.ld	9b39cbea346cc686b40ffdd0d06da72de7f796dcac5238b2d4d76d1287b68ba0	linker script
+ps5-homebrew-ui (ps5title)	tooling/native/app-symbols.map	8f695993837067b03e1b071e0d9e819f6014d3dc8b87390c6b6fce24855db7a3	symbol version script
+ps5-homebrew-ui (ps5title)	sce_sys/param.json	81459bdc9f92fecb15bedf0b961d7a61e28e5b947cc005421c6ddd6e127d4cba	base param.json (title id/name rewritten by build_ps5.py)
+ps5-homebrew-ui (ps5title)	runtime/libc.prx	e6ff45d16adf687855cc3b33b0c8a4132b6504360b221e0a34c7e99fb3ba0036	copied to dist/PPSA99222/sce_module/libc.prx
+LLVM 18.1.8 (Longshot Oberon)	deps/llvm/bin/clang	6ba915f37cbe20b15a22478de40bc796b4cb7e4717e4955362094f09e980db19	PS5_CLANG; sibling bin dir provides llvm-* tools
+PS5_Vulkan (Longshot Oberon)	deps/PS5_Vulkan/.deps/native/radv-release/lib/libvulkan_radeon.ps5.a	33c1bb3206e10472645a08edd0dcf7a7c5ff75d657a9e864df510f39fa98f450	RADV static archive linked by radv_link.py
+ps5-payload-sdk (Longshot Oberon)	deps/ps5-payload-sdk/bin/prospero-lld	cbc0e82708d9e71c46b0f0653ebd84255ac18c87dd62158482f24527ce42d817	linker for Vulkan build
+ps5-payload-sdk (Longshot Oberon)	deps/ps5-payload-sdk/target/lib/libps5platform.a	a4dbb9990a6c7d7d0457ab4c1197de069457455cd11fc5141a1c2eac486399c8	platform/libc shims
+ps5-opengl-sdk 1.0.0	sdk/manifest.sha256	f4b91f672be037fbac3f82494f1225deaf4c227a03f37ac3ffa56abb213b943f	SDK file hash manifest
+ps5-opengl-sdk 1.0.0	sdk/include/ps5_opengl_display.h	f311474cbde8455cf9fdd493ae8add96ea5c98985ab52d3cb481999b1a8f286a	PS5_OPENGL_PREFIX headers
+vulkanheaders v1.4.345	include/vulkan/vulkan.h	72b952cc6de70ee12d118d3095e80346b42ff01cfc6f2bbb37ec01800eab1da6	VULKAN_HEADERS
+shaderc/glslc	Debian package shaderc 2025.2-1 (spirv-tools 2025.1~rc1, glslang 15.1.0)		n/a; used only to regenerate vk_shaders_spv.h
+ps5-dump-forge-cli 0.7.2	ps5-dump-forge-cli	a0fd5b47be3783e12d015ee6b32fd9f02476f3c23906bce7b6e02ca0736a9ab3	external FFPKG packer/inspect tool (not in Git)

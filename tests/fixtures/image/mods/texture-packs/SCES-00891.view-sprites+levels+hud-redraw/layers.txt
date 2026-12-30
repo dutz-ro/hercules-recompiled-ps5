@@ -1,0 +1,18 @@
+# written by the launcher: SCES-00891.view-sprites+levels+hud-redraw
+base /app0/mods/texture-packs/SCES-00891
+skip sprites/SD1/S1_1
+add /app0/mods/texture-packs/SCES-00891/variants/hero-redraw/SD1/S1_1
+skip sprites/SD1/S1_4
+add /app0/mods/texture-packs/SCES-00891/variants/hero-redraw/SD1/S1_4
+skip sprites/SD3/S3_1
+add /app0/mods/texture-packs/SCES-00891/variants/hero-redraw/SD3/S3_1
+skip sprites/SD4/S4_1
+add /app0/mods/texture-packs/SCES-00891/variants/hero-redraw/SD4/S4_1
+skip sprites/SD4/S4_5
+add /app0/mods/texture-packs/SCES-00891/variants/hero-redraw/SD4/S4_5
+skip sprites/SD4/S4_8
+add /app0/mods/texture-packs/SCES-00891/variants/hero-redraw/SD4/S4_8
+skip sprites/SD4/S4_15
+add /app0/mods/texture-packs/SCES-00891/variants/hero-redraw/SD4/S4_15
+skip sprites/SD1/S1_77
+add /app0/mods/texture-packs/SCES-00891/variants/hero-redraw/SD1/S1_77

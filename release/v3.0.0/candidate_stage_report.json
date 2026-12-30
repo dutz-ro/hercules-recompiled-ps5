@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "release_dir": "herc_release_buildhost_v3-rofix4_20261230-1100Z",
+  "name": "PPSA99222-hercules-recompiled-v3rofix4-20261230-1100Z-c0babac7.ffpkg",
+  "files": 33,
+  "logical_bytes": 2762231730,
+  "changed_vs_v3_staging": [
+    "eboot.bin"
+  ],
+  "missing": [],
+  "extra": [],
+  "eboot_sha256": "c0babac732dcea9eb309687ec246aa5cc03645e3af24af714e76cd86d00d0f4d",
+  "eboot_size": 60865597,
+  "eboot_magic": "4f153d1d000101120101000060051005",
+  "h3p_sha256": "cd16651a26b572e1f71140a8d902cf8475441e7123a0bedde8fc9998bfe6b81a",
+  "h3p_size": 2272900269,
+  "profile_checks": {
+    "mods/texture-packs/SCES-00891/SCES-00891.h3p": true,
+    "sce_sys/icon0.png": true,
+    "settings.toml": true,
+    "mods/state.toml": true,
+    "mods/texture-packs/SCES-00891.view-sprites+levels+hud-redraw/layers.txt": true,
+    "game.toml": true
+  },
+  "baseline_manifest_sha256": "8b877c28ba09cd28ae02887ad29cfca0c0b4c26219a2f46602258f861a72cd29",
+  "candidate_staging_manifest_sha256": "6ab8b6947859a031bc5309370be964d8cc0627637ceb8b7871f3c9a064261a43"
+}

@@ -1,0 +1,25 @@
+[video]
+internal_resolution = "1080p"
+fullscreen = 0
+aspect_ratio = "16:9"
+vsync = "on"
+texture_filtering = "nearest"
+antialiasing = false
+crt_filter = "raw"
+scanlines = false
+scanline_strength = 0.35
+perspective_texturing = false
+geometry_correction = false
+auto_skip_fmv = false
+rewind = true
+renderer = "vulkan"
+
+[audio]
+frequency = 48000
+spu_hq = true
+
+[launcher]
+skip_launcher = true
+
+[controller]
+p1_device = "auto"
